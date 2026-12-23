@@ -1,4 +1,10 @@
 [[redirects]]
+  from = "/discord"
+  to = "https://discord.gg/hvK9dhSKQF"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "https://nathan-the-coder.cc.cd/:splat"
   status = 301
