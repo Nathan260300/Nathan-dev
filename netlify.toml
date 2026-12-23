@@ -1,0 +1,6 @@
+[[redirects]]
+  from = "/*"
+  to = "https://nathan-the-coder.cc.cd/:splat"
+  status = 301
+  force = true
+  preserve_query_string = true
