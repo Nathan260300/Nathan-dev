@@ -36,5 +36,14 @@ export default async (request) => {
         );
     }
 
+   if (
+        host === "fich.nathan-dev.cc.cd"
+    ) {
+        return Response.redirect(
+        `https://fich-team.netlify.app${path}${query}`,
+        301
+        );
+    }
+
     return new Response("Not Found", { status: 404 });
 };
